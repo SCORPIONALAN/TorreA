@@ -1,49 +1,32 @@
 # torreA — Arquitectos
 
-Aplicación web para la consultora de arquitectos **torreA**.
+## ¿Por qué?
 
-## Estructura
+TorreA Arquitectos necesitaba una plataforma digital que reflejara la calidad, creatividad y profesionalismo de su estudio. El objetivo era crear un espacio donde el portafolio, la historia y la comunicación con clientes potenciales fueran tan cuidados como cada uno de sus proyectos arquitectónicos.
 
-```
-├── client/          # React + Tailwind (Vite)
-├── server/          # Express API + SQLite
-└── README.md
-```
+## ¿Para qué?
 
-## Requisitos
+Esta solución permite:
 
-- Node.js 18+
+- Exhibir el portafolio de obras de manera visual, fluida y atractiva.
+- Facilitar el contacto directo con el estudio a través de un formulario moderno y seguro.
+- Gestionar y actualizar proyectos fácilmente desde un panel administrativo.
+- Brindar confianza y transparencia a clientes y colaboradores.
 
-## Instalación
+## ¿Cómo se logró?
 
-```bash
-# Instalar dependencias del cliente
-cd client
-npm install
+El desarrollo fue un proceso colaborativo, donde la visión arquitectónica se tradujo en una experiencia digital de alto nivel. Se combinaron tecnologías modernas y un diseño de interfaz sobresaliente para lograr una web robusta, elegante y fácil de usar.
 
-# Instalar dependencias del servidor
-cd ../server
-npm install
-```
+- **Diseño UI/UX:** Claude Design creó una interfaz única, minimalista y memorable, alineada con la identidad de TorreA.
+- **Frontend:** React y Tailwind CSS permitieron construir una experiencia rápida, responsiva y visualmente impactante.
+- **Backend:** Express.js y MySQL aseguran una gestión eficiente y segura de los datos.
+- **Despliegue:** Docker, Nginx y Cloudflare garantizan estabilidad, seguridad y escalabilidad.
 
-## Ejecución
+El resultado es una plataforma que no solo muestra proyectos, sino que transmite la esencia y valores del estudio.
 
-```bash
-# Terminal 1 — Backend (puerto 4000)
-cd server
-npm run dev
+---
 
-# Terminal 2 — Frontend (puerto 5173)
-cd client
-npm run dev
-```
+**Créditos:**
 
-## Admin
-
-Accede a `/admin` con las credenciales configuradas en `server/.env`:
-- Usuario: `admin`
-- Contraseña: `admin123`
-
-## Correo de contacto
-
-Configura las variables SMTP en `server/.env` para habilitar el envío de correos desde el formulario de contacto.
+- Interfaz y experiencia de usuario: **Claude Design** — ¡Gracias por la maravillosa interfaz!
+- Desarrollo principal: Michelle Torres — [michelletorres@torrearquitectos.com.mx](mailto:michelletorres@torrearquitectos.com.mx)
